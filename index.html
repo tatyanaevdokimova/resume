@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Татьяна Евдокимова — Head of Delivery / Director of Project Management</title>
+<meta name="description" content="Руководитель с 15+ летним опытом построения и масштабирования кросс-функциональных команд разработки">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #1a1a2e;
+    --ink-soft: #3d3d5c;
+    --ink-muted: #6b6b8a;
+    --accent: #2563eb;
+    --accent-soft: #dbeafe;
+    --accent-glow: #1d4ed8;
+    --warm: #f8f7f4;
+    --warm-deep: #f0efe9;
+    --white: #ffffff;
+    --border: #e2e1dc;
+    --serif: 'DM Serif Display', Georgia, serif;
+    --sans: 'Manrope', -apple-system, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    color: var(--ink);
+    background: var(--warm);
+    line-height: 1.7;
+    font-size: 16px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* === HERO === */
+  .hero {
+    background: var(--ink);
+    color: var(--white);
+    padding: 80px 0 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -20%;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(37,99,235,0.15) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -30%;
+    left: -10%;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(37,99,235,0.08) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .container {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 5vw, 3.2rem);
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    margin-bottom: 12px;
+  }
+
+  .hero .subtitle {
+    font-size: 1.15rem;
+    font-weight: 300;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 32px;
+    letter-spacing: 0.01em;
+  }
+
+  .contacts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.55);
+  }
+
+  .contacts a {
+    color: rgba(255,255,255,0.75);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .contacts a:hover { color: var(--white); }
+
+  .contacts span::before {
+    content: '·';
+    margin-right: 0;
+    display: none;
+  }
+
+  /* === MAIN === */
+  main { padding: 56px 0 80px; }
+
+  .section { margin-bottom: 52px; }
+
+  .section-label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--border);
+  }
+
+  /* Profile */
+  .profile-text {
+    font-size: 1.08rem;
+    line-height: 1.85;
+    color: var(--ink-soft);
+    font-weight: 400;
+  }
+
+  .profile-text strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Competencies grid */
+  .competencies {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .comp-item {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    font-size: 0.92rem;
+    font-weight: 500;
+    color: var(--ink-soft);
+    transition: all 0.25s ease;
+  }
+
+  .comp-item:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-glow);
+    transform: translateY(-1px);
+  }
+
+  /* Experience */
+  .job {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 40px;
+  }
+
+  .job::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 8px;
+    width: 8px;
+    height: 8px;
+    background: var(--accent);
+    border-radius: 50%;
+  }
+
+  .job::after {
+    content: '';
+    position: absolute;
+    left: 3.5px;
+    top: 20px;
+    bottom: -24px;
+    width: 1px;
+    background: var(--border);
+  }
+
+  .job:last-child::after { display: none; }
+
+  .job-title {
+    font-family: var(--serif);
+    font-size: 1.25rem;
+    font-weight: 400;
+    margin-bottom: 4px;
+    color: var(--ink);
+  }
+
+  .job-meta {
+    font-size: 0.88rem;
+    color: var(--accent);
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+
+  .job-period {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    margin-bottom: 12px;
+  }
+
+  .job-desc {
+    font-size: 0.88rem;
+    color: var(--ink-muted);
+    font-style: italic;
+    margin-bottom: 14px;
+  }
+
+  .job-group-title {
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink);
+    margin: 16px 0 8px;
+  }
+
+  .job ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .job li {
+    position: relative;
+    padding-left: 18px;
+    margin-bottom: 8px;
+    font-size: 0.93rem;
+    color: var(--ink-soft);
+    line-height: 1.65;
+  }
+
+  .job li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  .job .sub-list {
+    margin-left: 18px;
+    margin-top: 6px;
+  }
+
+  .job .sub-list li { font-size: 0.88rem; color: var(--ink-muted); }
+  .job .sub-list li::before { content: '·'; }
+
+  /* Skills table */
+  .skills-grid {
+    display: grid;
+    gap: 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--white);
+  }
+
+  .skill-row {
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .skill-row:last-child { border-bottom: none; }
+
+  .skill-label {
+    padding: 14px 20px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    border-right: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+  }
+
+  .skill-value {
+    padding: 14px 20px;
+    font-size: 0.92rem;
+    color: var(--ink-soft);
+    display: flex;
+    align-items: center;
+  }
+
+  /* Education */
+  .edu-item {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+  }
+
+  .edu-item:last-child { border-bottom: none; }
+
+  .edu-title {
+    font-size: 0.93rem;
+    font-weight: 500;
+    color: var(--ink);
+  }
+
+  .edu-title span {
+    font-weight: 400;
+    color: var(--ink-muted);
+  }
+
+  .edu-year {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    white-space: nowrap;
+  }
+
+  /* Footer */
+  footer {
+    text-align: center;
+    padding: 32px;
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+    border-top: 1px solid var(--border);
+  }
+
+  /* Print */
+  @media print {
+    .hero { padding: 40px 0 30px; }
+    body { font-size: 14px; }
+    .comp-item:hover { transform: none; }
+  }
+
+  /* Mobile */
+  @media (max-width: 640px) {
+    .hero { padding: 56px 0 44px; }
+    .container { padding: 0 20px; }
+    .competencies { grid-template-columns: 1fr; }
+    .contacts { flex-direction: column; gap: 8px; }
+    .skill-row { grid-template-columns: 1fr; }
+    .skill-label { border-right: none; border-bottom: 1px solid var(--border); }
+    .edu-item { flex-direction: column; gap: 4px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="container">
+    <h1>Татьяна Евдокимова</h1>
+    <p class="subtitle">Head of Delivery / Director of Project Management</p>
+    <div class="contacts">
+      <span><a href="mailto:tatyana.evdokimova@gmail.com">tatyana.evdokimova@gmail.com</a></span>
+      <span><a href="tel:+79031246263">+7 (903) 124-62-63</a></span>
+      <span>Telegram: tatyanaevdokimova</span>
+      <span>Москва</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+
+    <!-- PROFILE -->
+    <div class="section">
+      <div class="section-label">Профиль</div>
+      <p class="profile-text">
+        Руководитель с <strong>15+ летним опытом</strong> построения и масштабирования кросс-функциональных команд разработки (20–50+ человек), включая распределённые команды. Специализируюсь на выстраивании процессов delivery для крупных заказчиков (enterprise-уровень), управлении проектными бюджетами, внедрении Agile-методологий и создании командной культуры, которая удерживает людей и клиентов. Сертифицированный <strong>PME</strong>, преподаватель <strong>Яндекс.Практикума</strong>.
+      </p>
+    </div>
+
+    <!-- COMPETENCIES -->
+    <div class="section">
+      <div class="section-label">Ключевые компетенции</div>
+      <div class="competencies">
+        <div class="comp-item">Построение и масштабирование команд (20–50+ чел.)</div>
+        <div class="comp-item">Найм, адаптация, развитие сотрудников</div>
+        <div class="comp-item">Agile-трансформация (Scrum, Kanban, гибрид)</div>
+        <div class="comp-item">Управление клиентскими ожиданиями (enterprise)</div>
+        <div class="comp-item">Бюджетирование и контроль Roadmap</div>
+        <div class="comp-item">Настройка процессов delivery и коммуникаций</div>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="section">
+      <div class="section-label">Опыт работы</div>
+
+      <div class="job">
+        <div class="job-title">Руководитель отдела аналитики и проектного менеджмента</div>
+        <div class="job-meta">ООО «Квантум Арт»</div>
+        <div class="job-period">сентябрь 2010 — настоящее время</div>
+        <p class="job-desc">Крупные проекты для телекома, банковского сектора и enterprise-клиентов: МТС, МГТС, МТС Банк, ПСБ, ОКБ, РГО и др.</p>
+
+        <div class="job-group-title">Команда и процессы</div>
+        <ul>
+          <li>Сформировала и масштабировала отдел из 20+ менеджеров, разработчиков и аналитиков с нуля</li>
+          <li>Выстроила устойчивые команды с низкой текучкой — за счёт сочетания психологического подхода, доверительных отношений и профессиональной требовательности (регулярные 1:1, аттестации, менторинг)</li>
+          <li>Внедрила гибридную модель (Scrum + Kanban), заметно сократив цикл от идеи до релиза</li>
+          <li>Автоматизировала отчётность (Jira + Confluence), упростив согласования и повысив прозрачность для заказчиков</li>
+          <li>Управляла бюджетами проектного портфеля: планирование, контроль расходов, финансовая отчётность перед заказчиками</li>
+        </ul>
+
+        <div class="job-group-title">Проекты и клиенты</div>
+        <ul>
+          <li>Запустила 50+ проектов (веб- и мобильные приложения):
+            <ul class="sub-list">
+              <li>Личные кабинеты МТС и МГТС</li>
+              <li>Мобильное приложение РГО</li>
+              <li>Платформа «Мои подписки», ЛК кредитного бюро ОКБ</li>
+            </ul>
+          </li>
+          <li>Удержала ключевых клиентов (МТС, МГТС) на протяжении 15 лет через прозрачную отчётность и управление ожиданиями</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <div class="job-title">Project Manager (совместительство)</div>
+        <div class="job-meta">Carusel Club — сервис аренды электросамокатов</div>
+        <div class="job-period">август 2020 — октябрь 2021</div>
+        <ul>
+          <li>Запустила мобильное приложение с нуля (Flutter, Go, React) — 50 000 пользователей за первый год</li>
+          <li>Внедрила Scrum-процессы, значительно ускорив цикл релизов</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- TEACHING -->
+    <div class="section">
+      <div class="section-label">Экспертная деятельность</div>
+
+      <div class="job">
+        <div class="job-title">Преподаватель, наставник, ревьюер</div>
+        <div class="job-meta">Яндекс.Практикум</div>
+        <div class="job-period">апрель 2022 — настоящее время</div>
+        <p class="job-desc">Курсы: «Менеджер проектов в IT», «Продакт-менеджмент», «Основы управления проектами», «Нейросети для бизнеса».</p>
+        <ul>
+          <li>Подготовила более 1 000 студентов по управлению проектами и продуктовому менеджменту, продолжаю преподавать</li>
+          <li>Провожу воркшопы для студентов, провела 300+ (оценка студентов: 4.9/5)</li>
+          <li>Улучшила систему проверки ДЗ, существенно сократив время обратной связи студентам</li>
+          <li>Преподаю в магистратурах МФТИ, МИФИ и других вузов-партнёров Яндекс.Практикума</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="section">
+      <div class="section-label">Инструменты и навыки</div>
+      <div class="skills-grid">
+        <div class="skill-row">
+          <div class="skill-label">Методологии</div>
+          <div class="skill-value">Scrum, Kanban, Waterfall, гибридные модели</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Инструменты</div>
+          <div class="skill-value">Jira, Confluence, Trello, Kaiten, Figma, Miro, Notion, MS Project</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">AI</div>
+          <div class="skill-value">ChatGPT, Claude — для аналитики, автоматизации и управленческих задач</div>
+        </div>
+        <div class="skill-row">
+          <div class="skill-label">Языки</div>
+          <div class="skill-value">Русский — родной, Английский — B2, рабочий уровень для переговоров и документации</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="section-label">Сертификации и образование</div>
+      <div class="edu-item">
+        <div class="edu-title">PME (Project Management Expert) <span>— профессиональная сертификация по управлению проектами на базе PMBOK (российский аналог PMP)</span></div>
+        <div class="edu-year">до 2028</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-title">Курсы по психологии <span>— гештальт, командообразование, применяю в управлении</span></div>
+        <div class="edu-year"></div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-title">Big Data для менеджеров <span>— SkillFactory</span></div>
+        <div class="edu-year">2022</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-title">Менеджмент в интернет-бизнесе <span>— Бизнес-школа RMA</span></div>
+        <div class="edu-year">2010–2011</div>
+      </div>
+      <div class="edu-item">
+        <div class="edu-title">Государственный Университет Управления <span>— высшее образование, диплом с отличием</span></div>
+        <div class="edu-year">1998–2003</div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    Татьяна Евдокимова · Москва · 2026
+  </div>
+</footer>
+
+</body>
+</html>
